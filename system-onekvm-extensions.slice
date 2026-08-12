@@ -1,0 +1,10 @@
+[Unit]
+Description=OneKVM extension processes
+PartOf=onekvm.service
+BindsTo=onekvm.service
+After=onekvm.service
+
+[Slice]
+CPUAccounting=yes
+MemoryAccounting=yes
+TasksAccounting=yes
